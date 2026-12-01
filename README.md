@@ -14,7 +14,7 @@ Laravel 13, MySQL, Tailwind CSS (CDN), Alpine.js (CDN).
 Syarat: PHP 8.3+, Composer, MySQL, koneksi internet.
 
 ```bash
-git clone <url-repo>
+git clone (https://github.com/Christianliot/portal-berita)
 cd portal-berita
 composer install
 copy .env.example .env
