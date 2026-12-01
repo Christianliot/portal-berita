@@ -41,7 +41,7 @@ class NewsController extends Controller
         $news = new News($data);
         $news->slug = Str::slug($data['title']) . '-' . Str::lower(Str::random(5));
         $news->is_slider = $request->boolean('is_slider');
-        $news->user_id = 1; // penyederhanaan tugas; di aplikasi nyata: Auth::id()
+        $news->user_id = auth()->id();
 
         if ($request->hasFile('image')) {
             $news->image = $request->file('image')->store('news', 'public');
