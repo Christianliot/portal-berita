@@ -14,7 +14,7 @@ Laravel 13, MySQL, Tailwind CSS (CDN), Alpine.js (CDN).
 Syarat: PHP 8.3+, Composer, MySQL, koneksi internet.
 
 ```bash
-git clone (https://github.com/Christianliot/portal-berita)
+git clone https://github.com/Christianliot/portal-berita
 cd portal-berita
 composer install
 copy .env.example .env
@@ -31,8 +31,3 @@ php artisan serve
 
 - Situs: http://127.0.0.1:8000
 - Admin: http://127.0.0.1:8000/admin
-
-## Catatan
-
-Halaman admin sengaja tanpa login (penyederhanaan untuk tugas).
-Tidak untuk dipakai di produksi.
